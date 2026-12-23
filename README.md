@@ -5,7 +5,8 @@ This repository implements a unified sensitivity-based framework for functional 
 @article{Deng2026LieGeometric,   
 author  = {Deng, X. and Qian, Z. and Shao, H. and Wang, F. and Jiang, Y.},   
 title   = {Lie-Geometric Functional Model Reduction via Sensitivity Subspace Projection},   
-journal = {NEUCOM},   year    = {2026},   
+journal = {NEUCOM},   
+year    = {2026},   
 note    = {Revision submitted} 
 } 
 ```
