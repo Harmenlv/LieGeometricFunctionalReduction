@@ -1,0 +1,42 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.pt
+*.bin
+*.coef
+*.svd
+*.top
+*.log
+.env
+classical/data/
+classical/results/
+updates/cifar-10-batches-py/
+updates/MiniBooNE_PID.txt
+updates/trajectories/*.npy
+updates/**/*.csv
+quantum*/formal/
+exchange/formal/
+quantum_geometry/results/*.csv
+figures/*.pdf
+tables/*.tex
+
+# Python packaging and local environments
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw external datasets and large experiment artifacts
+classical/data/
+classical/results/
+updates/cifar-10-batches-py/
+updates/MiniBooNE_PID.txt
+updates/trajectories/*.npy
