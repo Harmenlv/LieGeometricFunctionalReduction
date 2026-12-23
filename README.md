@@ -1,16 +1,6 @@
 
 This repository implements a unified sensitivity-based framework for functional model reduction. It studies how to retain a low-dimensional set of parameter-update directions while preserving the responses of classical neural networks and quantum systems.
 
-```
-@article{Deng2026LieGeometric,   
-author  = {Deng, X. and Qian, Z. and Shao, H. and Wang, F. and Jiang, Y.},   
-title   = {Lie-Geometric Functional Model Reduction via Sensitivity Subspace Projection},   
-journal = {NEUCOM},   
-year    = {2026},   
-note    = {Revision submitted} 
-} 
-```
-
 The framework contains three complementary components:
 
 - **Spectral**: selects the leading eigenspace of the functional sensitivity Gram operator.
@@ -243,7 +233,15 @@ The GPU workflow may overwrite or reject existing output directories. Use a fres
 
 If you use this code or build on the methods in your research, please cite the associated work:
 
-> Xing Deng, Zheng Qian, Haijian Shao, Fei Wang, and Yingtao Jiang, “Lie-Geometric Functional Model Reduction via Sensitivity Subspace Projection.”
+```
+@article{Deng2026LieGeometric,   
+author  = {Deng, X. and Qian, Z. and Shao, H. and Wang, F. and Jiang, Y.},   
+title   = {Lie-Geometric Functional Model Reduction via Sensitivity Subspace Projection},   
+journal = {NEUCOM},   
+year    = {2026},   
+note    = {Revision submitted} 
+} 
+```
 
 Please use the final published bibliographic information and DOI when they become available. If the manuscript is still under review or has not yet been assigned a DOI, do not invent publication metadata.
 
