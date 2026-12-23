@@ -1,0 +1,25 @@
+{
+  "protocol_version": "v3-structure-ablation-1.0",
+  "datasets": {
+    "C-MAPSS": {
+      "config": "configs/cmapss_full.json",
+      "checkpoint_dir": "results/cmapss_v3"
+    },
+    "MiniBooNE": {
+      "config": "configs/miniboone_full.json",
+      "checkpoint_dir": "results/miniboone_v3"
+    },
+    "CASP": {
+      "config": "configs/casp_full.json",
+      "checkpoint_dir": "results/casp_v3"
+    }
+  },
+  "result_dir": "results/structure_ablation_v1",
+  "k": 5,
+  "calibration_size": 512,
+  "test_measure_size": 1024,
+  "directions_per_seed": 20,
+  "delta_norm": 0.01,
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20260917
+}

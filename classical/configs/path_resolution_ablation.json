@@ -1,0 +1,25 @@
+{
+  "protocol_version": "v3-path-resolution-ablation-1.0",
+  "datasets": {
+    "C-MAPSS": {
+      "config": "configs/cmapss_full.json",
+      "checkpoint_dir": "results/cmapss_v3"
+    },
+    "MiniBooNE": {
+      "config": "configs/miniboone_full.json",
+      "checkpoint_dir": "results/miniboone_v3"
+    }
+  },
+  "result_dir": "results/path_resolution_ablation_v1",
+  "k": 5,
+  "calibration_size": 512,
+  "path_measure_size": 128,
+  "seed_limit": 5,
+  "directions_per_seed": 3,
+  "signs": [-1, 1],
+  "relative_scales": [0.001, 0.003, 0.01, 0.03, 0.1],
+  "quadrature_nodes": [11, 21, 41],
+  "bootstrap_repetitions": 10000,
+  "bootstrap_seed": 20260919,
+  "bound_tolerance": 1e-6
+}
